@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Boldonse&family=Russo+One&display=swap');
+
+* {
+    margin: 0;
+}
+
+.Frame {
+  height: 100vh; /* 100% of the viewport height */
+  background-color: #0F1923;
+}
+
+.HeroFrame{
+  height: 80%;
+}
+
+.FooterFrame {
+  height: 20%;
+}
+
+.Disclaimer {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.534);
+}
+
+.HeroText{
+    color: #EAE7E1;
+    margin: 0;
+    font-size: 5rem;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.btn{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2rem;
+}
+
+.customFont{
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+}
+
+.navbar{
+  height: 10vh;
+}
+
+.SubOne {
+  height: 15%;
+}
+
+.SubTwo{
+  height: 85%;
+}
+
+.Menu{
+  color: #EAE7E1;
+}
+
+.maxlength{
+  width: 100%;
+}
+
+.dropdown-menu-dark {
+  background-color: #0F1923;
+}
+
+.Menu li{
+  margin: 1.5rem 0;
+  font-family: "Russo One", sans-serif;
+  font-size: 1.5rem;
+}
+
+.logo {
+  max-width: 75px;
+  width: 75px;
+  min-width: 50px;
+  height: auto;
+  max-height: 75px;
+}
+
+
+@media (max-width: 768px) {
+  .logo {
+    width: 7.5vw;      
+    min-width: 75px;  
+  }
+
+  
+}
+
+@media (max-width: 480px) {
+  .logo {
+    width: 10vw; 
+    min-width: 50px;  
+    max-width: 120px;   
+  }
+}
+
+.dropdown-menu {
+  max-height: 300px;
+  overflow-y: auto;
+  min-width: 250px; 
+}
+
+.dropdown-item {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: none; 
+  padding: 8px 16px;
+}
+
+.ProfileDisplay .profile-display-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-color: rgba(15, 25, 35, 0.5);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ProfileDisplay .theme-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+.ProfileDisplay .gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.904), rgba(0, 0, 0, 0));
+  z-index: 2;
+}
+
+.ProfileDisplay .rank-icon {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 80px;
+  height: 80px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 3;
+  border-radius: 8px;
+}
+
+.ProfileDisplay .ingame-name {
+  position: absolute;
+  top: 12%;
+  left: 13%;
+  color: #EAE7E1;
+  font-family: "Russo One", sans-serif;
+  font-size: 2.5rem;
+  z-index: 3;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.ProfileDisplay .agent-portrait {
+  position: absolute;
+  right: 0;
+  top: 10%;
+  width: 40%;
+  height: 80%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 3;
+}
+
+@media (max-width: 768px) {
+  .ProfileDisplay .profile-display-container {
+    height: 300px;
+  }
+  
+  .ProfileDisplay .agent-portrait {
+    width: 50%;
+  }
+  
+  .ProfileDisplay .rank-icon {
+    width: 60px;
+    height: 60px;
+    top: 15px;
+    left: 15px;
+  }
+
+  .ProfileDisplay .ingame-name {
+    font-size: 1.8rem;
+    top: 15px;
+  }
+
+  .ProfileDisplay .gradient-overlay {
+    width: 50%;
+  }
+}
+

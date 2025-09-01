@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+    crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Agent Profile</title>
+</head>
+<body>
+    <div class="container-fluid Frame">
+            <div class="row SubOne">
+                <nav class="navbar">
+                    <div class="container">
+                        <a class="navbar-brand ms-3" href="#">
+                        <img src="/img/ValLogo.png" class="logo" alt="Bootstrap">
+                        </a>
+                        <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">About</button>
+
+                        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title text-danger customFont" id="offcanvasWithBothOptionsLabel">Valorant Agent Profile</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <p>This is Agent Profile Maker. This project is not affiliated with, sponsored, or endorsed by Riot Games.</p>
+                            <p>This Project uses of Fetch Functionality of Javascript and API Integration. This current project state has limitation.</p>
+                            <p>More features will be added in the future.</p>
+                            <p>Thank you for visiting!</p>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="row d-flex SubTwo">
+                <div class="col-2 adjustBlock"></div>
+                <div class="col-xl-2 mt-4 d-flex flex-column align-items-center">
+                <ul class="list-unstyled Menu">
+                    <li><input type="text" id="userName" placeholder="In-game Name" required maxlength="20"></li>
+                    <li>
+                        <div class="dropdown">
+                        <button class="btn btn-danger dropdown-toggle maxlength agentBtn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Agent
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-dark AgentList">
+                            <li><input type="text" class="form-control mb-2" placeholder="Search agents..." id="agentSearch"></li>
+                            
+                        </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="dropdown">
+                        <button class="btn btn-danger dropdown-toggle maxlength themeBtn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Theme
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-dark ThemeList">
+                            <li><input type="text" class="form-control mb-2" placeholder="Search themes..." id="themeSearch"></li>
+                            
+                        </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="dropdown">
+                        <button class="btn btn-danger dropdown-toggle maxlength rankBtn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Rank
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-dark RankList">
+                            <li><input type="text" class="form-control mb-2" placeholder="Search ranks..." id="rankSearch"></li>
+                            
+                        </ul>
+                        </div>
+                    </li>
+                    <li class="maxlength btn btn-danger" id="submitBtn">Submit</li>
+                </ul>
+                </div>
+                <div class="col-xl-6 ProfileDisplay">
+                    <div class="profile-display-container">
+                        <div class="theme-background" id="themeBackground"></div>
+                        <div class="gradient-overlay"></div>
+                        <div class="rank-icon" id="rankIcon"></div>
+                        <div class="ingame-name" id="ingameName"></div>
+                        <div class="agent-portrait" id="agentPortrait"></div>
+                    </div>
+                </div>
+                <div class="col-xl-2"></div>
+            </div>
+    </div>
+        </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+    crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</html>
