@@ -3,42 +3,91 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
-    rel="stylesheet" 
-    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
-    crossorigin="anonymous">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="styles.css" />
-    <title>Val. Agent Profile</title>
+    <title>Valorant Agent Profile Forge</title>
   </head>
-  <body>
-    <div class="container-fluid Frame">
-        <div class="row HeroFrame">
-          <div class="col-12 flex-column d-flex justify-content-center align-items-center">
-            <div class="text-center">
-              <span class=" HeroText">Valorant</span>
-              <span class="text-center HeroText">Agent Profile</span> 
-            </div>
-            <div>
-              <button type="button" class="btn btn-danger btn-lg StartBtn">Start Now</button>
-            </div>
+  <body class="landing-page">
+    <div class="container-fluid Frame landing-frame px-0">
+      <nav class="container landing-nav" aria-label="Main navigation">
+        <a class="brand-lockup" href="index.html" aria-label="Valorant Agent Profile home">
+          <span class="brand-mark">V</span>
+          <span>
+            <strong>Agent Profile</strong>
+            <small>API Driven Fan Tool</small>
+          </span>
+        </a>
+        <a class="btn valorant-btn btn-sm" href="app.html">Launch Builder</a>
+      </nav>
+
+      <main class="container landing-hero">
+        <section class="hero-copy" aria-labelledby="heroTitle">
+          <p class="eyebrow">Live Valorant API • Agent • Bundle • Rank</p>
+          <h1 id="heroTitle" class="HeroText hero-title">
+            Valorant <span>Agent Profile</span>
+          </h1>
+          <p class="hero-description">
+            Create a cinematic player-card style profile using live API data. Pick an agent,
+            weapon bundle theme, rank, and in-game name, then generate a share-ready fan card.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn valorant-btn btn-lg StartBtn">Start Now</button>
+            <a class="ghost-link" href="app.html">Skip intro →</a>
           </div>
-        </div>
-        <div class="row FooterFrame">
-          <div class="col-3"></div>
-          <div class="col-lg-6 m-3">
-            <h2 class="text-start Disclaimer">
-            Disclaimer:
-            This is a personal, fan-made website created under Riot Games’ Legal Jibber Jabber policy for non-commercial use.
-            This project is not affiliated with, sponsored, or endorsed by Riot Games.
-            Riot Games, Valorant, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
-          </h2>
+        </section>
+
+        <section class="hero-preview-card" aria-label="Sample generated profile card">
+          <div class="preview-glow"></div>
+          <div class="sample-card">
+            <div class="sample-grid"></div>
+            <div class="sample-rank">DIA</div>
+            <div class="sample-copy">
+              <span>Profile Forge</span>
+              <strong>KREME</strong>
+              <small>Yoru • Rupture • Diamond</small>
+            </div>
+            <div class="sample-agent-shape"></div>
           </div>
-          <div class="col-3"></div>
-        </div>
+        </section>
+      </main>
+
+      <section class="container feature-strip" aria-label="Project highlights">
+        <article>
+          <span>01</span>
+          <strong>API Driven</strong>
+          <p>Agents, bundles, and competitive tiers are loaded dynamically.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <strong>Premium Card</strong>
+          <p>Depth, glow, tactical overlays, and a cleaner creator flow.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>Fan Project</strong>
+          <p>Clear non-commercial disclaimer and transparent project context.</p>
+        </article>
+      </section>
+
+      <footer class="container FooterFrame landing-disclaimer">
+        <p>
+          Disclaimer: This is a personal, fan-made website created under Riot Games’ Legal Jibber Jabber policy
+          for non-commercial use. This project is not affiliated with, sponsored, or endorsed by Riot Games.
+          Riot Games, Valorant, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+        </p>
+      </footer>
     </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="main.js"></script>
   </body>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
-  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
-  crossorigin="anonymous"></script>
-  <script src="main.js"></script>
 </html>
